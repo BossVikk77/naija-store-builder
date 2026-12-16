@@ -31,7 +31,7 @@ If Windows PowerShell blocks `npm`, use `npm.cmd`.
 
 | File | What goes there |
 |---|---|
-| `store.config.ts` | Name, contacts, city, hours, the line shown in Google results, WhatsApp or Paystack checkout, home page words and photos, reasons to buy, policies, owner's login details |
+| `store.config.ts` | Name, contacts, city, where you deliver, hours, the line shown in Google results, WhatsApp or Paystack checkout, home page words and photos, reasons to buy, policies, owner's login details |
 | `cloudflare.config.ts` | Only the three settings at the top: short store name, domain, sender email |
 | `public/style.css` | Colours and font at the top, then layout if the design needs it |
 | `public/icon.svg`, `public/icon.png` | The small icon in the browser tab, and the same one at 180 x 180 for phones |

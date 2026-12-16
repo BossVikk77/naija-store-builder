@@ -614,7 +614,7 @@ it("opens every WhatsApp link in a new tab", async () => {
 
 it("gives search engines a page list, prices and proper titles", async () => {
 	store.searchTitle = "Solar lamps in Aba";
-	store.city = "Aba";
+	store.sellsTo = "Nigeria";
 	await db
 		.prepare("UPDATE products SET description = ? WHERE id = 1")
 		.bind("Bright </script><script>alert(1)</script>")
@@ -632,6 +632,7 @@ it("gives search engines a page list, prices and proper titles", async () => {
 	}
 
 	expect(await text("/")).toContain("<title>Solar lamps in Aba | ");
+	expect(await text("/shop")).toContain("<title>All products in Nigeria | ");
 	const product = await text(
 		list.find((address) => address.includes("/product/1/"))!.slice(SITE.length),
 	);

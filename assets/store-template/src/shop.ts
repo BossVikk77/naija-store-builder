@@ -272,7 +272,7 @@ export async function shop(request: Request, db: D1Database, url: URL): Promise<
 	if (at > 1) place.searchParams.set("page", String(at));
 	const names = results.slice(0, 5).map((p) => p.name);
 	return page({
-		title: q ? title : `${title} in ${store.city}`,
+		title: q ? title : `${title} in ${store.sellsTo}`,
 		address: place.href,
 		description: category
 			? `See prices and order for delivery or pickup: ${names.join("; ")}.`

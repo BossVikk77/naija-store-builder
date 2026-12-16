@@ -4,8 +4,8 @@ export const store = {
 	name: "Sample Store",
 	tagline: "TO CONFIRM: what you sell, in a few words",
 	intro: "TO CONFIRM: a sentence on the main things you sell, and how customers get them.",
-	// The store's line in Google results: what you sell, and where.
-	searchTitle: "TO CONFIRM: such as Ankara and lace fabrics in Aba",
+	// The store's line in Google results: what you sell, and where you sell it.
+	searchTitle: "TO CONFIRM: such as Ankara and lace fabrics in Nigeria",
 	// "paystack" = cart and online payment. "whatsapp" = customers send the cart on WhatsApp.
 	checkout: "paystack" as "paystack" | "whatsapp",
 	whatsapp: "2348000000000", // TO CONFIRM: digits only, starting with 234
@@ -13,6 +13,7 @@ export const store = {
 	email: "TO CONFIRM",
 	address: "TO CONFIRM",
 	city: "TO CONFIRM",
+	sellsTo: "TO CONFIRM", // where you deliver, for Google. One city, or Nigeria
 	hours: "TO CONFIRM",
 	cacNumber: "", // shown only when the owner gives one
 	reasons: ["TO CONFIRM: a true reason to trust this business"], // [] leaves this part out
